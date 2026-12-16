@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mmodmcqdataset.github.io/sitemap.xml
